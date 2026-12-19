@@ -3,20 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LinkVibe Studios | Mobile Games & Apps</title>
+    <title>LinkVibe Studios | Mobile Games &amp; Word Scramble Trivia</title>
+    <meta name="title" content="LinkVibe Studios | Mobile Games &amp; Word Scramble Trivia">
+    <meta name="description" content="LinkVibe Studios is an independent mobile game studio crafting engaging puzzle, trivia, and word games for Android. Play Word Scramble Trivia with 3,100+ questions and 10 live neon themes.">
+    <meta name="keywords" content="LinkVibe Studios, Word Scramble Trivia, Android word game, indie game developer, mobile puzzle trivia">
+    <meta name="author" content="LinkVibe Studios">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://linkvibestudios.com/">
+
+    <!-- Open Graph / Social Media Preview Cards -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://linkvibestudios.com/">
-    <meta property="og:title" content="LinkVibe Studios | Mobile Games & Apps">
-    <meta property="og:description" content="Engaging, rewarding mobile gaming experiences. Play Word Scramble Trivia on Android.">
-    <meta property="og:image" content="https://linkvibestudios.com/landscape-banner.png">    
+    <meta property="og:site_name" content="LinkVibe Studios">
+    <meta property="og:title" content="LinkVibe Studios | Mobile Games &amp; Word Scramble Trivia">
+    <meta property="og:description" content="Play Word Scramble Trivia on Android — 3,100+ trivia puzzles, 10+ themed categories, 10 live neon themes, and daily streak rewards.">
+    <meta property="og:image" content="https://linkvibestudios.com/landscape-banner.png">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://linkvibestudios.com/">
+    <meta name="twitter:title" content="LinkVibe Studios | Mobile Games &amp; Word Scramble Trivia">
+    <meta name="twitter:description" content="Play Word Scramble Trivia on Android — 3,100+ trivia puzzles, 10+ themed categories, 10 live neon themes, and daily streak rewards.">
+    <meta name="twitter:image" content="https://linkvibestudios.com/landscape-banner.png">
+
     <!-- Favicon & App Identity -->
     <link rel="icon" type="image/jpeg" sizes="192x192" href="https://linkvibestudios.com/circular-emblem.jpg">
     <link rel="icon" type="image/jpeg" sizes="32x32" href="https://linkvibestudios.com/circular-emblem.jpg">
-    <link rel="apple-touch-icon" href="https://linkvibestudios.com/circular-emblem.jpg">    
+    <link rel="apple-touch-icon" href="https://linkvibestudios.com/circular-emblem.jpg">
     <meta name="theme-color" content="#090812">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://linkvibestudios.com/#organization",
+          "name": "LinkVibe Studios",
+          "url": "https://linkvibestudios.com",
+          "email": "support@linkvibestudios.com"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://linkvibestudios.com/#game",
+          "name": "Word Scramble Trivia",
+          "operatingSystem": "Android",
+          "applicationCategory": "GameApplication",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        }
+      ]
+    }
+    </script>
+
     <style>
         :root {
             --bg-base: #090812;
@@ -37,11 +84,19 @@
             --pill-purple-border: rgba(139, 92, 246, 0.25);
         }
 
-        * {
+        *, *::before, *::after {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
             scroll-behavior: smooth;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
         }
 
         body {
@@ -49,116 +104,6 @@
             color: var(--text-body);
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
             line-height: 1.6;
-            overflow-x: hidden;
-        }
-
-        /* --- STICKY NAVIGATION --- */
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: rgba(9, 8, 18, 0.92);
-            backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--border-subtle);
-            padding: 16px 32px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-brand {
-            display: flex;
-            align-items: center;
-            text-decoration: none;
-            font-family: 'Rajdhani', sans-serif;
-            font-size: 1.55rem;
-            font-weight: 800;
-            color: #ffffff;
-            letter-spacing: 0.8px;
-            transition: transform 0.2s ease, text-shadow 0.2s ease;
-        }
-
-        .nav-brand:hover {
-            transform: scale(1.02);
-            text-shadow: 0 0 16px rgba(0, 217, 255, 0.6);
-        }
-
-        .nav-brand span {
-            color: var(--cyan-accent);
-            margin: 0 2px;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 28px;
-            align-items: center;
-        }
-
-        .nav-links a {
-            color: var(--text-body);
-            text-decoration: none;
-            font-size: 0.95rem;
-            font-weight: 600;
-            transition: color 0.2s ease, text-shadow 0.2s ease;
-        }
-
-        .nav-links a:hover {
-            color: #ffffff;
-            text-shadow: 0 0 10px rgba(192, 132, 252, 0.7);
-        }
-
-        /* --- NEON ANIMATED SHOWCASE CENTER BANNER --- */
-        @keyframes neonGlowShift {
-            0% {
-                background-position: 0% 50%;
-                box-shadow: 0 0 30px rgba(0, 217, 255, 0.35), 0 0 60px rgba(124, 58, 237, 0.25);
-            }
-            50% {
-                background-position: 100% 50%;
-                box-shadow: 0 0 45px rgba(236, 72, 153, 0.45), 0 0 80px rgba(0, 217, 255, 0.35);
-            }
-            100% {
-                background-position: 0% 50%;
-                box-shadow: 0 0 30px rgba(0, 217, 255, 0.35), 0 0 60px rgba(124, 58, 237, 0.25);
-            }
-        }
-
-        .showcase-banner-section {
-            width: 100%;
-            max-width: 1200px;
-            margin: 32px auto 0;
-            padding: 0 24px;
-            display: flex;
-            justify-content: center;
-        }
-
-        .neon-banner-wrapper {
-            position: relative;
-            width: 100%;
-            padding: 3px;
-            border-radius: 20px;
-            background: linear-gradient(120deg, var(--cyan-accent), var(--purple-btn), var(--pink-accent), var(--cyan-accent));
-            background-size: 300% 300%;
-            animation: neonGlowShift 6s ease infinite;
-            transition: transform 0.3s ease;
-        }
-
-        .neon-banner-wrapper:hover {
-            transform: translateY(-2px);
-        }
-
-        .neon-banner-frame {
-            width: 100%;
-            border-radius: 17px;
-            overflow: hidden;
-            background: var(--bg-base);
-            display: flex;
-        }
-
-        .neon-banner-frame img {
-            width: 100%;
-            height: auto;
-            display: block;
         }
 
         /* --- SECTION COMMONS --- */
@@ -205,6 +150,7 @@
         .btn-purple {
             display: inline-flex;
             align-items: center;
+            justify-content: center;
             gap: 10px;
             background: var(--purple-btn);
             color: #ffffff;
@@ -229,6 +175,7 @@
         .btn-dark-outline {
             display: inline-flex;
             align-items: center;
+            justify-content: center;
             gap: 10px;
             background: rgba(255, 255, 255, 0.04);
             color: var(--text-heading);
@@ -250,41 +197,6 @@
             box-shadow: 0 4px 20px rgba(139, 92, 246, 0.35);
         }
 
-        .btn-play-dark {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            background: var(--bg-card-inner);
-            color: var(--text-heading);
-            font-family: 'Inter', sans-serif;
-            font-weight: 600;
-            font-size: 0.95rem;
-            padding: 12px 24px;
-            border-radius: 8px;
-            text-decoration: none;
-            border: 1px solid var(--border-purple);
-            transition: all 0.25s ease;
-        }
-
-        .btn-play-dark:hover {
-            background: #272147;
-            border-color: #c084fc;
-            color: #ffffff;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 22px rgba(192, 132, 252, 0.4);
-        }
-
-        .btn-play-dark svg {
-            width: 20px;
-            height: 20px;
-            fill: #ffffff;
-            transition: transform 0.2s ease;
-        }
-
-        .btn-play-dark:hover svg {
-            transform: scale(1.1);
-        }
-
         /* --- HERO SECTION --- */
         .hero-grid {
             display: grid;
@@ -296,6 +208,7 @@
 
         .hero-actions {
             display: flex;
+            flex-wrap: wrap;
             gap: 16px;
             margin-top: 28px;
         }
@@ -352,23 +265,25 @@
 
         .featured-title-wrap h3 {
             font-family: 'Rajdhani', sans-serif;
-            font-size: 1.85rem;
+            font-size: 1.95rem;
             font-weight: 800;
             color: var(--text-heading);
+            line-height: 1.1;
         }
 
         .featured-grid {
             display: grid;
-            grid-template-columns: 1.25fr 0.75fr;
-            gap: 40px;
-            margin-top: 28px;
+            grid-template-columns: 1.05fr 0.95fr;
+            gap: 36px;
+            margin-top: 24px;
+            align-items: start;
         }
 
         .features-subgrid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(2, 1fr);
             gap: 14px;
-            margin: 24px 0 28px;
+            margin-bottom: 20px;
         }
 
         .feature-card {
@@ -381,36 +296,36 @@
 
         .feature-card:hover {
             transform: translateY(-3px);
-            border-color: rgba(139, 92, 246, 0.4);
+            border-color: rgba(0, 217, 255, 0.45);
             box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
         }
 
         .feature-icon-box {
             width: 32px;
             height: 32px;
-            background: rgba(139, 92, 246, 0.15);
-            border-radius: 6px;
+            background: rgba(139, 92, 246, 0.16);
+            border-radius: 8px;
             display: flex;
             align-items: center;
             justify-content: center;
-            margin-bottom: 12px;
+            margin-bottom: 10px;
         }
 
         .feature-icon-box svg {
             width: 18px;
             height: 18px;
-            fill: #c084fc;
+            fill: var(--cyan-accent);
         }
 
         .feature-card h4 {
             font-size: 0.95rem;
             font-weight: 700;
-            margin-bottom: 6px;
+            margin-bottom: 5px;
             color: var(--text-heading);
         }
 
         .feature-card p {
-            font-size: 0.82rem;
+            font-size: 0.83rem;
             color: var(--text-body);
             line-height: 1.45;
         }
@@ -422,17 +337,28 @@
             padding: 20px;
             display: flex;
             flex-direction: column;
+            gap: 14px;
+        }
+
+        .screenshots-header-row {
+            display: flex;
             justify-content: space-between;
+            align-items: center;
+            gap: 12px;
         }
 
         .screenshots-label {
             font-family: 'Rajdhani', sans-serif;
-            font-size: 0.8rem;
+            font-size: 0.85rem;
             font-weight: 700;
             letter-spacing: 1.5px;
-            color: var(--text-dim);
+            color: var(--cyan-accent);
             text-transform: uppercase;
-            margin-bottom: 12px;
+        }
+
+        .screenshots-hint {
+            font-size: 0.76rem;
+            color: var(--text-dim);
         }
 
         .screenshots-preview-row {
@@ -442,12 +368,13 @@
         }
 
         .screenshot-mock {
-            background: #000000;
+            background: #06050d;
             border: 1px solid var(--border-purple);
             border-radius: 10px;
             overflow: hidden;
+            aspect-ratio: 9 / 16;
             display: block;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
             cursor: pointer;
             transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
         }
@@ -460,13 +387,13 @@
 
         .screenshot-mock img {
             width: 100%;
-            height: auto;
+            height: 100%;
+            object-fit: cover;
             display: block;
         }
 
         .promo-art-container {
-            margin-top: 14px;
-            border-radius: 10px;
+            border-radius: 12px;
             overflow: hidden;
             border: 1px solid var(--border-purple);
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
@@ -474,8 +401,8 @@
         }
 
         .promo-art-container:hover {
-            transform: scale(1.02);
-            border-color: #00d9ff;
+            transform: scale(1.015);
+            border-color: var(--cyan-accent);
         }
 
         .promo-art-container img {
@@ -484,21 +411,91 @@
             display: block;
         }
 
+        /* --- GAMEPLAY VIDEO SHOWCASE --- */
+        .video-showcase {
+            margin-top: 32px;
+            padding: 28px;
+            background: linear-gradient(135deg, rgba(26, 22, 51, 0.95), rgba(14, 11, 30, 0.95));
+            border: 1px solid rgba(0, 217, 255, 0.25);
+            border-radius: 18px;
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 32px;
+            align-items: center;
+        }
+
+        .shorts-frame {
+            width: 245px;
+            aspect-ratio: 9 / 16;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 2px solid rgba(0, 217, 255, 0.55);
+            box-shadow: 0 0 28px rgba(0, 217, 255, 0.22), 0 12px 32px rgba(0, 0, 0, 0.55);
+            background: #000000;
+        }
+
+        .shorts-frame iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+        }
+
+        .video-copy h4 {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.75rem;
+            font-weight: 800;
+            color: var(--text-heading);
+            margin-bottom: 10px;
+        }
+
+        .video-copy p {
+            color: var(--text-body);
+            font-size: 0.96rem;
+            line-height: 1.6;
+            max-width: 520px;
+            margin-bottom: 18px;
+        }
+
+        .video-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 22px;
+        }
+
+        .video-tag {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #e2e8f0;
+            background: rgba(124, 58, 237, 0.2);
+            border: 1px solid rgba(139, 92, 246, 0.35);
+            padding: 5px 12px;
+            border-radius: 9999px;
+        }
+
+        .video-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
         /* --- LIGHTBOX FULLSCREEN MODAL --- */
         .lightbox-modal {
             display: none;
-            position: fixed;
+            position: fixed !important;
+            inset: 0 !important;
             z-index: 1000;
-            left: 0;
-            top: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(5, 4, 12, 0.88);
+            width: 100vw !important;
+            height: 100vh !important;
+            background-color: rgba(5, 4, 12, 0.92);
             backdrop-filter: blur(10px);
             align-items: center;
             justify-content: center;
             padding: 24px;
             opacity: 0;
+            overflow: hidden !important;
+            touch-action: none !important;
             transition: opacity 0.25s ease;
         }
 
@@ -510,10 +507,12 @@
         .lightbox-content-frame {
             position: relative;
             max-width: 90vw;
-            max-height: 88vh;
+            max-height: 90vh;
             display: flex;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
+            gap: 12px;
             animation: modalZoom 0.25s ease;
         }
 
@@ -523,24 +522,31 @@
         }
 
         .lightbox-img {
-            max-width: 100%;
-            max-height: 85vh;
+            max-width: 86vw !important;
+            max-height: 78vh !important;
             border-radius: 18px;
             border: 2px solid var(--cyan-accent);
             box-shadow: 0 0 35px rgba(0, 217, 255, 0.4), 0 0 70px rgba(124, 58, 237, 0.35);
-            object-fit: contain;
+            object-fit: contain !important;
             display: block;
+        }
+
+        .lightbox-caption {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #e2e8f0;
+            text-align: center;
         }
 
         .modal-close {
             position: absolute;
-            top: -18px;
-            right: -18px;
+            top: -16px;
+            right: -16px;
             background: #181433;
             border: 1px solid var(--cyan-accent);
             color: #ffffff;
-            width: 36px;
-            height: 36px;
+            width: 38px;
+            height: 38px;
             border-radius: 50%;
             font-size: 1.4rem;
             font-weight: 700;
@@ -554,9 +560,39 @@
         }
 
         .modal-close:hover {
-            transform: scale(1.15);
+            transform: scale(1.12);
             background: var(--purple-btn);
         }
+
+        .modal-nav {
+            position: fixed;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(24, 20, 51, 0.9);
+            border: 1px solid var(--cyan-accent);
+            color: #ffffff;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 0 16px rgba(0, 217, 255, 0.35);
+            transition: transform 0.2s ease, background 0.2s ease;
+            user-select: none;
+            z-index: 1010;
+        }
+
+        .modal-nav:hover {
+            background: var(--purple-btn);
+            transform: translateY(-50%) scale(1.08);
+        }
+
+        .modal-prev { left: 18px; }
+        .modal-next { right: 18px; }
 
         /* --- STUDIO & ROADMAP --- */
         .studio-grid {
@@ -580,6 +616,7 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            gap: 14px;
             transition: transform 0.25s ease, border-color 0.25s ease;
         }
 
@@ -602,6 +639,7 @@
             border-radius: 10px;
             text-transform: uppercase;
             letter-spacing: 0.5px;
+            white-space: nowrap;
         }
 
         .status-live {
@@ -714,8 +752,8 @@
             color: var(--text-body);
         }
 
-        .form-group input, 
-        .form-group select, 
+        .form-group input,
+        .form-group select,
         .form-group textarea {
             background: var(--bg-card-inner);
             border: 1px solid var(--border-purple);
@@ -727,8 +765,8 @@
             transition: border-color 0.2s ease;
         }
 
-        .form-group input:focus, 
-        .form-group select:focus, 
+        .form-group input:focus,
+        .form-group select:focus,
         .form-group textarea:focus {
             outline: none;
             border-color: #a78bfa;
@@ -751,7 +789,7 @@
             gap: 18px;
         }
 
-        /* --- FOOTER (TALLER PROPORTIONAL BANNER) --- */
+        /* --- FOOTER --- */
         footer {
             background: #06050d;
             padding: 55px 32px 30px;
@@ -798,7 +836,8 @@
 
         .footer-nav {
             display: flex;
-            gap: 28px;
+            flex-wrap: wrap;
+            gap: 24px;
         }
 
         .footer-nav a {
@@ -822,211 +861,121 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
             font-size: 0.82rem;
             color: var(--text-dim);
         }
 
+        /* --- RESPONSIVE BREAKPOINTS --- */
         @media (max-width: 900px) {
             .hero-grid, .featured-grid, .studio-grid, .support-box {
                 grid-template-columns: 1fr;
             }
-            .features-subgrid {
+            .video-showcase {
                 grid-template-columns: 1fr;
+                justify-items: center;
+                text-align: center;
+            }
+            .video-tags, .video-actions {
+                justify-content: center;
+            }
+            .featured-box, .support-box {
+                padding: 28px 20px;
             }
             .form-row {
                 grid-template-columns: 1fr;
             }
         }
-/* --- MOBILE & VIEWPORT FIXES --- */
-*, *::before, *::after {
-  box-sizing: border-box;
-}
 
-html, body {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: hidden;
-  margin: 0;
-  padding: 0;
-}
-
-/* Compact Brand Title */
-.brand-logo, header a.brand, header h1, header .logo {
-  display: inline-flex !important;
-  align-items: baseline !important;
-  justify-content: center !important;
-  gap: 4px !important;
-  white-space: nowrap !important;
-  letter-spacing: normal !important;
-}
-
-/* Clean stacked pill navigation */
-@media (max-width: 768px) {
-  header, nav, .navbar, .nav-container {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    gap: 12px !important;
-    padding: 14px 16px !important;
-    width: 100% !important;
-  }
-
-  nav ul, .nav-links, .nav-menu {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    justify-content: center !important;
-    gap: 8px !important;
-    width: 100% !important;
-    padding: 0 !important;
-    margin: 0 !important;
-    list-style: none !important;
-  }
-
-  nav a, .nav-links a {
-    display: inline-block !important;
-    font-size: 13px !important;
-    padding: 6px 14px !important;
-    background: rgba(255, 255, 255, 0.05) !important;
-    border: 1px solid rgba(255, 255, 255, 0.12) !important;
-    border-radius: 9999px !important;
-    white-space: nowrap !important;
-  }
-}
-
-/* Prevent modal drift */
-.lightbox-modal, .modal, #screenshot-modal {
-  position: fixed !important;
-  inset: 0 !important;
-  width: 100vw !important;
-  height: 100vh !important;
-  overflow: hidden !important;
-  touch-action: none !important;
-}
-
-.lightbox-modal img, .modal img, #screenshot-modal img {
-  max-width: 88vw !important;
-  max-height: 80vh !important;
-  object-fit: contain !important;
-}
-    </style>
-    <!-- ================= SEO & METADATA ================= -->
-  <title>LinkVibe Studios | Mobile Games & Word Scramble Trivia</title>
-  <meta name="title" content="LinkVibe Studios | Mobile Games & Word Scramble Trivia">
-  <meta name="description" content="LinkVibe Studios is an independent mobile game development studio crafting engaging puzzle, trivia, and word games for Android.">
-  <meta name="keywords" content="LinkVibe Studios, Word Scramble Trivia, Android word game, indie game developer, mobile puzzle trivia">
-  <meta name="author" content="LinkVibe Studios">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://linkvibestudios.com/">
-
-  <!-- Open Graph / Social Media Preview Cards -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://linkvibestudios.com/">
-  <meta property="og:site_name" content="LinkVibe Studios">
-  <meta property="og:title" content="LinkVibe Studios | Mobile Games & Apps">
-  <meta property="og:description" content="Independent mobile game development studio crafting engaging puzzle, trivia, and word games for Android.">
-  <meta property="og:image" content="https://linkvibestudios.com/assets/og-preview.png">
-
-  <!-- Twitter Cards -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://linkvibestudios.com/">
-  <meta name="twitter:title" content="LinkVibe Studios | Mobile Games & Apps">
-  <meta name="twitter:description" content="Independent mobile game development studio crafting engaging puzzle, trivia, and word games for Android.">
-  <meta name="twitter:image" content="https://linkvibestudios.com/assets/og-preview.png">
-
-  <!-- Structured Data (JSON-LD) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://linkvibestudios.com/#organization",
-        "name": "LinkVibe Studios",
-        "url": "https://linkvibestudios.com",
-        "email": "support@linkvibestudios.com"
-      },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://linkvibestudios.com/#game",
-        "name": "Word Scramble Trivia",
-        "operatingSystem": "Android",
-        "applicationCategory": "GameApplication",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
+        @media (max-width: 600px) {
+            .features-subgrid {
+                grid-template-columns: 1fr;
+            }
+            .screenshots-preview-row {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .shorts-frame {
+                width: 100%;
+                max-width: 260px;
+            }
+            .modal-nav {
+                width: 38px;
+                height: 38px;
+                font-size: 1.25rem;
+            }
+            .modal-prev { left: 10px; }
+            .modal-next { right: 10px; }
         }
-      }
-    ]
-  }
-  </script>
-  <!-- ================= END SEO & METADATA ================= -->
+    </style>
 </head>
 <body>
 
     <!-- HEADER & NAVIGATION -->
-<header style="width: 100%; padding: 14px 16px 14px; background: rgba(9, 8, 18, 0.96); border-bottom: 1px solid rgba(255, 255, 255, 0.08); display: flex; flex-direction: column; align-items: center; gap: 12px; box-sizing: border-box;">
-  <a href="https://linkvibestudios.com/" style="display: flex; justify-content: center; width: 100%; max-width: 780px; overflow: hidden;">
-    <img src="linkvibe-banner.png" alt="LinkVibe™ Studios - Games & Apps" style="width: 100%; max-height: 190px; object-fit: contain; display: block;">
-  </a>
-  <nav style="display: flex !important; flex-direction: row !important; flex-wrap: wrap !important; justify-content: center !important; align-items: center !important; gap: 8px !important; margin: 0 !important; padding: 0 !important; width: 100% !important;">
-    <a href="#games" style="display: inline-flex !important; width: auto !important; flex: 0 0 auto !important; font-size: 13px; font-weight: 600; color: #94a3b8; text-decoration: none; padding: 6px 14px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 9999px; white-space: nowrap !important;">Games</a>
-    <a href="#studio" style="display: inline-flex !important; width: auto !important; flex: 0 0 auto !important; font-size: 13px; font-weight: 600; color: #94a3b8; text-decoration: none; padding: 6px 14px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 9999px; white-space: nowrap !important;">Studio</a>
-    <a href="#support" style="display: inline-flex !important; width: auto !important; flex: 0 0 auto !important; font-size: 13px; font-weight: 600; color: #94a3b8; text-decoration: none; padding: 6px 14px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 9999px; white-space: nowrap !important;">Support</a>
-    <a href="privacy.html" style="display: inline-flex !important; width: auto !important; flex: 0 0 auto !important; font-size: 13px; font-weight: 600; color: #94a3b8; text-decoration: none; padding: 6px 14px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 9999px; white-space: nowrap !important;">Privacy Policy</a>
-  </nav>
-</header>
+    <header style="width: 100%; padding: 14px 16px 14px; background: rgba(9, 8, 18, 0.96); border-bottom: 1px solid rgba(255, 255, 255, 0.08); display: flex; flex-direction: column; align-items: center; gap: 12px; box-sizing: border-box;">
+        <a href="https://linkvibestudios.com/" style="display: flex; justify-content: center; width: 100%; max-width: 780px; overflow: hidden;">
+            <img src="linkvibe-banner.png" alt="LinkVibe Studios - Games &amp; Apps" style="width: 100%; max-height: 190px; object-fit: contain; display: block;">
+        </a>
+        <nav style="display: flex !important; flex-direction: row !important; flex-wrap: wrap !important; justify-content: center !important; align-items: center !important; gap: 8px !important; margin: 0 !important; padding: 0 !important; width: 100% !important;">
+            <a href="#games" style="display: inline-flex !important; width: auto !important; flex: 0 0 auto !important; font-size: 13px; font-weight: 600; color: #94a3b8; text-decoration: none; padding: 6px 14px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 9999px; white-space: nowrap !important;">Games</a>
+            <a href="#preview" style="display: inline-flex !important; width: auto !important; flex: 0 0 auto !important; font-size: 13px; font-weight: 600; color: #94a3b8; text-decoration: none; padding: 6px 14px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 9999px; white-space: nowrap !important;">Gameplay</a>
+            <a href="#studio" style="display: inline-flex !important; width: auto !important; flex: 0 0 auto !important; font-size: 13px; font-weight: 600; color: #94a3b8; text-decoration: none; padding: 6px 14px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 9999px; white-space: nowrap !important;">Studio</a>
+            <a href="#support" style="display: inline-flex !important; width: auto !important; flex: 0 0 auto !important; font-size: 13px; font-weight: 600; color: #94a3b8; text-decoration: none; padding: 6px 14px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 9999px; white-space: nowrap !important;">Support</a>
+            <a href="privacy.html" style="display: inline-flex !important; width: auto !important; flex: 0 0 auto !important; font-size: 13px; font-weight: 600; color: #94a3b8; text-decoration: none; padding: 6px 14px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 9999px; white-space: nowrap !important;">Privacy Policy</a>
+        </nav>
+    </header>
 
     <!-- HERO SECTION -->
-    <section style="padding-top: 12px !important; margin-top: 0 !important;">
+    <section style="padding-top: 24px !important; margin-top: 0 !important;">
         <div class="hero-grid">
             <div>
-                <div class="badge-pill">🎮 Independent Game Studio</div>
-                <h1 class="section-heading">LinkVibe Studios</h1>
-                <p class="section-desc">Engaging, rewarding mobile gaming experiences built for players everywhere. Designed with responsive controls, thoughtful pacing, and instant gameplay.</p>
+                <div class="badge-pill">Independent Game Studio</div>
+                <h1 class="section-heading">LinkVibe Studios™</h1>
+                <p class="section-desc">Engaging, rewarding mobile gaming experiences built for players everywhere. Designed with snappy neon arcade polish, responsive controls, and instant pick-up-and-play fun.</p>
                 <div class="hero-actions">
                     <a href="#games" class="btn-purple">Explore Our Games &rsaquo;</a>
-                    <a href="#studio" class="btn-dark-outline">Our Studio</a>
+                    <a href="#preview" class="btn-dark-outline">Watch Gameplay</a>
                 </div>
             </div>
             <div>
-        <div style="margin: 20px 0 14px; display: flex; justify-content: center;">
-          <a class="btn-purple" href="https://play.google.com/store/apps/details?id=com.linkvibestudios.wordscrambletrivia" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; max-width: 280px; padding: 12px 18px; font-size: 14px; font-weight: 700; text-decoration: none; border-radius: 12px; box-sizing: border-box;">
-            <svg viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: currentColor;"><path d="M3.609 1.814L13.793 12 3.61 22.186c-.36-.36-.61-.88-.61-1.486V3.3c0-.606.25-1.126.61-1.486zM15.207 13.414l2.122 2.121-12.72 7.345 10.598-9.466zm0-2.828L4.609 1.12 17.33 8.465l-2.123 2.121zm1.414 1.414l3.18-1.836c.866-.5 1.414.048 1.414.542v.588c0 .494-.548 1.042-1.414.542l-3.18-1.836z"/></svg>
-            Get it on Google Play
-            <span style="font-size: 0.8rem; margin-left: 2px;">↗</span>
-          </a>
-        </div>
-        <div class="hero-card-preview">
-          <img src="square-icon.png" alt="Word Scramble Trivia" class="hero-game-img">
-        </div>
-      </div>
+                <div style="margin: 0 0 16px; display: flex; justify-content: center;">
+                    <a class="btn-purple" href="https://play.google.com/store/apps/details?id=com.linkvibestudios.wordscrambletrivia" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; max-width: 280px; padding: 12px 18px; font-size: 14px; font-weight: 700; text-decoration: none; border-radius: 12px;">
+                        <svg viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: currentColor;"><path d="M3.609 1.814L13.793 12 3.61 22.186c-.36-.36-.61-.88-.61-1.486V3.3c0-.606.25-1.126.61-1.486zM15.207 13.414l2.122 2.121-12.72 7.345 10.598-9.466zm0-2.828L4.609 1.12 17.33 8.465l-2.123 2.121zm1.414 1.414l3.18-1.836c.866-.5 1.414.048 1.414.542v.588c0 .494-.548 1.042-1.414.542l-3.18-1.836z"/></svg>
+                        Get it on Google Play
+                        <span style="font-size: 0.8rem; margin-left: 2px;">&#8599;</span>
+                    </a>
+                </div>
+                <div class="hero-card-preview">
+                    <img src="square-icon.png" alt="Word Scramble Trivia" class="hero-game-img">
+                </div>
             </div>
-        
+        </div>
     </section>
 
     <!-- FEATURED GAME SECTION -->
     <section id="games">
         <div class="featured-box">
-            <div class="badge-pill">Featured Game</div>
+            <div class="badge-pill">Featured Game • Neon Arcade Edition</div>
             <div class="featured-header">
                 <img src="square-icon.png" alt="Word Scramble Trivia Icon" class="featured-icon-img">
                 <div class="featured-title-wrap">
                     <h3>Word Scramble Trivia</h3>
-                    <span style="font-size: 0.85rem; color: #a78bfa; font-weight: 600;">Available on Android</span>
+                    <span style="font-size: 0.85rem; color: #a78bfa; font-weight: 600;">Free on Android • Google Play</span>
                 </div>
             </div>
 
             <p class="section-desc" style="max-width: 100%;">
-                A fast-paced, brain-teasing anagram and vocabulary challenge designed for Android. Features thousands of levels, dynamic category trivia, earnable rewards, and competitive leaderboards.
+                Pair classic word-unscrambling puzzles with pop-culture, history, movies, music, and sports trivia. Solve over <strong>3,100+</strong> curated questions across <strong>10+ themed decks</strong> and <strong>6 difficulty tiers</strong>—wrapped in a crisp neon arcade UI with <strong>10 live color themes</strong>, a daily Lucky Spin Wheel, and 30-day streak rewards.
             </p>
-<div style="margin: 16px 0 24px;">
-      <a class="btn-purple" href="https://play.google.com/store/apps/details?id=com.linkvibestudios.wordscrambletrivia" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; max-width: 280px; padding: 12px 18px; font-size: 14px; font-weight: 700; text-decoration: none; border-radius: 12px; box-sizing: border-box;">
-        <svg viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: currentColor;"><path d="M3.609 1.814L13.793 12 3.61 22.186c-.36-.36-.61-.88-.61-1.486V3.3c0-.606.25-1.126.61-1.486zM15.207 13.414l2.122 2.121-12.72 7.345 10.598-9.466zm0-2.828L4.609 1.12 17.33 8.465l-2.123 2.121zm1.414 1.414l3.18-1.836c.866-.5 1.414.048 1.414.542v.588c0 .494-.548 1.042-1.414.542l-3.18-1.836z"/></svg>
-        Get it on Google Play
-        <span style="font-size: 0.8rem; margin-left: 2px;">↗</span>
-      </a>
-    </div>
+
+            <div style="margin: 18px 0 24px;">
+                <a class="btn-purple" href="https://play.google.com/store/apps/details?id=com.linkvibestudios.wordscrambletrivia" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; max-width: 280px; padding: 12px 18px; font-size: 14px; font-weight: 700; text-decoration: none; border-radius: 12px;">
+                    <svg viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: currentColor;"><path d="M3.609 1.814L13.793 12 3.61 22.186c-.36-.36-.61-.88-.61-1.486V3.3c0-.606.25-1.126.61-1.486zM15.207 13.414l2.122 2.121-12.72 7.345 10.598-9.466zm0-2.828L4.609 1.12 17.33 8.465l-2.123 2.121zm1.414 1.414l3.18-1.836c.866-.5 1.414.048 1.414.542v.588c0 .494-.548 1.042-1.414.542l-3.18-1.836z"/></svg>
+                    Get it on Google Play
+                    <span style="font-size: 0.8rem; margin-left: 2px;">&#8599;</span>
+                </a>
+            </div>
+
             <div class="featured-grid">
                 <div>
                     <div class="features-subgrid">
@@ -1034,42 +983,113 @@ html, body {
                             <div class="feature-icon-box">
                                 <svg viewBox="0 0 24 24"><path d="M20.5 11H19V7c0-1.1-.9-2-2-2h-4V3.5C13 2.12 11.88 1 10.5 1S8 2.12 8 3.5V5H4c-1.1 0-1.99.9-1.99 2v3.8H3.5c1.49 0 2.7 1.21 2.7 2.7s-1.21 2.7-2.7 2.7H2V20c0 1.1.9 2 2 2h3.8v-1.5c0-1.49 1.21-2.7 2.7-2.7 1.49 0 2.7 1.21 2.7 2.7V22H17c1.1 0 2-.9 2-2v-4h1.5c1.38 0 2.5-1.12 2.5-2.5s-1.12-2.5-2.5-2.5z"/></svg>
                             </div>
-                            <h4>Solo Puzzle Play</h4>
-                            <p>Thousands of levels across multiple themed categories.</p>
+                            <h4>3,100+ Trivia Puzzles</h4>
+                            <p>10+ category decks—including Movies &amp; TV, History, Music, Gaming, and Random Mix—across 6 tiers.</p>
                         </div>
+
                         <div class="feature-card">
                             <div class="feature-icon-box">
-                                <svg viewBox="0 0 24 24"><path d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94.63 1.5 1.98 2.63 3.61 2.96V19H7v2h10v-2h-4v-3.1c1.63-.33 2.98-1.46 3.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2zM5 8V7h2v3.82C5.84 10.4 5 9.3 5 8zm14 0c0 1.3-.84 2.4-2 2.82V7h2v1z"/></svg>
+                                <svg viewBox="0 0 24 24"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9c.83 0 1.5-.67 1.5-1.5 0-.39-.15-.74-.39-1.01-.23-.26-.38-.61-.38-.99 0-.83.67-1.5 1.5-1.5H16c2.76 0 5-2.24 5-5 0-4.42-4.03-8-9-8zm-5.5 9c-.83 0-1.5-.67-1.5-1.5S5.67 9 6.5 9 8 9.67 8 10.5 7.33 12 6.5 12zm3-4C8.67 8 8 7.33 8 6.5S8.67 5 9.5 5s1.5.67 1.5 1.5S10.33 8 9.5 8zm5 0c-.83 0-1.5-.67-1.5-1.5S13.67 5 14.5 5s1.5.67 1.5 1.5S15.33 8 14.5 8zm3 4c-.83 0-1.5-.67-1.5-1.5S16.67 9 17.5 9s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
                             </div>
-                            <h4>Achievements & Boards</h4>
-                            <p>Seamless Google Play Games services integration.</p>
+                            <h4>10 Live Neon Themes</h4>
+                            <p>Swap themes anytime—from Sunset Amber and Emerald Glow to Cyber Cyan and Vibrant Magenta.</p>
                         </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon-box">
+                                <svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+                            </div>
+                            <h4>30-Day Streak &amp; Spin</h4>
+                            <p>Claim escalating daily streak calendars up to 1,000 coins and spin the Lucky Wheel for jackpots.</p>
+                        </div>
+
                         <div class="feature-card">
                             <div class="feature-icon-box">
                                 <svg viewBox="0 0 24 24"><path d="M9 21c0 .55.45 1 1 1h4c.55 0 1-.45 1-1v-1H9v1zm3-19C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74 0-3.86-3.14-7-7-7z"/></svg>
                             </div>
-                            <h4>Rewarded Hints</h4>
-                            <p>Earn helpful in-game hints as you solve challenging puzzles.</p>
+                            <h4>Smart Boosters</h4>
+                            <p>Use Hint, Bomb, and Reveal tools to clear decoy letters and keep flawless solve streaks alive.</p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon-box">
+                                <svg viewBox="0 0 24 24"><path d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94.63 1.5 1.98 2.63 3.61 2.96V19H7v2h10v-2h-4v-3.1c1.63-.33 2.98-1.46 3.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2zM5 8V7h2v3.82C5.84 10.4 5 9.3 5 8zm14 0c0 1.3-.84 2.4-2 2.82V7h2v1z"/></svg>
+                            </div>
+                            <h4>Stats &amp; 30 Milestones</h4>
+                            <p>Track career progress, flawless solves, and best streaks while unlocking milestone coin bonuses.</p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon-box">
+                                <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                            </div>
+                            <h4>Google Play Games</h4>
+                            <p>Seamless Google Play profile linking plus optional ad-free upgrade right inside Settings.</p>
                         </div>
                     </div>
 
-                    </div>
-
-                <div class="screenshots-placeholder">
-                    <div class="screenshots-label">In-Game Screenshots</div>
-                    <div class="screenshots-preview-row">
-                        <div class="screenshot-mock" onclick="openLightbox('screen-1.jpg')">
-                            <img src="screen-1.jpg" alt="Word Scramble Trivia - Solving Puzzle">
-                        </div>
-                        <div class="screenshot-mock" onclick="openLightbox('screen-2.jpg')">
-                            <img src="screen-2.jpg" alt="Word Scramble Trivia - Category Selection">
-                        </div>
-                        <div class="screenshot-mock" onclick="openLightbox('screen-3.jpg')">
-                            <img src="screen-3.jpg" alt="Word Scramble Trivia - Puzzle Solved & Rewards">
-                        </div>
-                    </div>
                     <div class="promo-art-container">
                         <img src="landscape-banner.png" alt="Word Scramble Trivia Promo Banner">
+                    </div>
+                </div>
+
+                <div class="screenshots-placeholder">
+                    <div class="screenshots-header-row">
+                        <div class="screenshots-label">In-Game Screenshots</div>
+                        <span class="screenshots-hint">Click any screen to enlarge</span>
+                    </div>
+                    <div class="screenshots-preview-row">
+                        <div class="screenshot-mock" onclick="openLightbox(0)">
+                            <img src="screen-1.png" alt="Word Scramble Trivia - Flawless Solve Burst">
+                        </div>
+                        <div class="screenshot-mock" onclick="openLightbox(1)">
+                            <img src="screen-2.png" alt="Word Scramble Trivia - Sunset Amber Puzzle Board">
+                        </div>
+                        <div class="screenshot-mock" onclick="openLightbox(2)">
+                            <img src="screen-3.png" alt="Word Scramble Trivia - Select Topic Categories">
+                        </div>
+                        <div class="screenshot-mock" onclick="openLightbox(3)">
+                            <img src="screen-4.png" alt="Word Scramble Trivia - Lucky Spin Wheel">
+                        </div>
+                        <div class="screenshot-mock" onclick="openLightbox(4)">
+                            <img src="screen-5.png" alt="Word Scramble Trivia - 30-Day Streak Rewards">
+                        </div>
+                        <div class="screenshot-mock" onclick="openLightbox(5)">
+                            <img src="screen-6.png" alt="Word Scramble Trivia - Career Stats and Milestones">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GAMEPLAY PREVIEW VIDEO -->
+            <div id="preview" class="video-showcase">
+                <div class="shorts-frame">
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/0IONFovyqtc?rel=0"
+                        title="Word Scramble Trivia – Gameplay Preview"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-copy">
+                    <div class="badge-pill" style="margin-bottom: 12px;">Official Gameplay Preview</div>
+                    <h4>See the Neon Arcade Action</h4>
+                    <p>Watch live word-unscrambling rounds, instant solve shockwaves, real-time theme switching, category deck browsing, and the 30-day streak rewards calendar in 26 seconds.</p>
+                    <div class="video-tags">
+                        <span class="video-tag">3,100+ Questions</span>
+                        <span class="video-tag">10+ Categories</span>
+                        <span class="video-tag">10 Live Neon Themes</span>
+                        <span class="video-tag">Daily Rewards</span>
+                    </div>
+                    <div class="video-actions">
+                        <a class="btn-purple" href="https://play.google.com/store/apps/details?id=com.linkvibestudios.wordscrambletrivia" target="_blank" rel="noopener noreferrer">
+                            Download Free on Google Play
+                        </a>
+                        <a class="btn-dark-outline" href="https://www.youtube.com/watch?v=0IONFovyqtc" target="_blank" rel="noopener noreferrer">
+                            Watch on YouTube &#8599;
+                        </a>
                     </div>
                 </div>
             </div>
@@ -1083,10 +1103,10 @@ html, body {
                 <div class="badge-pill">The Studio</div>
                 <h2 class="section-heading">Built by Indie Developers, For Players</h2>
                 <p class="section-desc" style="margin-bottom: 16px;">
-                    LinkVibe Studios is an independent mobile game development studio dedicated to crafting polished, rewarding experiences for Android players worldwide. We believe great games come from passion and precision — every level, every mechanic, and every update is built with our players in mind.
+                    LinkVibe Studios™ is an independent mobile game development studio dedicated to crafting polished, rewarding experiences for Android players worldwide. We believe great games come from passion and precision — every puzzle, every mechanic, and every update is built with our players in mind.
                 </p>
                 <p class="section-desc">
-                    We're actively expanding our catalog with future multi-platform titles and are committed to responsive updates driven by community feedback.
+                    We're actively expanding our catalog with new themed decks and future mobile apps, driven by responsive updates and player feedback.
                 </p>
             </div>
 
@@ -1096,23 +1116,23 @@ html, body {
                     <div class="roadmap-card">
                         <div>
                             <h4>Word Scramble Trivia</h4>
-                            <p style="font-size: 0.82rem; color: var(--text-dim); margin-top: 2px;">Android Core Release</p>
+                            <p style="font-size: 0.82rem; color: var(--text-dim); margin-top: 2px;">Neon Arcade UI &amp; 3,100+ Puzzles</p>
                         </div>
                         <span class="roadmap-status status-live">Live on Google Play</span>
                     </div>
 
                     <div class="roadmap-card">
                         <div>
-                            <h4>Expanded Level Packs</h4>
-                            <p style="font-size: 0.82rem; color: var(--text-dim); margin-top: 2px;">New themed trivia categories</p>
+                            <h4>Expanded Trivia Decks</h4>
+                            <p style="font-size: 0.82rem; color: var(--text-dim); margin-top: 2px;">Fresh themed categories &amp; seasonal packs</p>
                         </div>
-                        <span class="roadmap-status status-soon">Coming Soon</span>
+                        <span class="roadmap-status status-soon">In Progress</span>
                     </div>
 
                     <div class="roadmap-card">
                         <div>
                             <h4>New Title in Development</h4>
-                            <p style="font-size: 0.82rem; color: var(--text-dim); margin-top: 2px;">Upcoming mobile experience</p>
+                            <p style="font-size: 0.82rem; color: var(--text-dim); margin-top: 2px;">Upcoming Android experience</p>
                         </div>
                         <span class="roadmap-status status-future">2027</span>
                     </div>
@@ -1128,18 +1148,18 @@ html, body {
                 <div class="badge-pill">Player Support</div>
                 <h2 class="section-heading">Player Support</h2>
                 <p class="section-desc">We're here to help. Reach out for bug reports, account inquiries, or general feedback.</p>
-                
+
                 <div class="direct-email">
                     <span>Direct Email</span>
-                    <a href="mailto:support@linkvibestudios.com">support@linkvibestudios.com ↗</a>
+                    <a href="mailto:support@linkvibestudios.com">support@linkvibestudios.com &#8599;</a>
                 </div>
 
                 <p style="font-size: 0.82rem; color: var(--text-dim); margin-top: 14px;">Response time is typically within 1–2 business days.</p>
 
                 <ul>
-                    <li>Bug reports & technical issues</li>
-                    <li>Account & data deletion requests</li>
-                    <li>General feedback & suggestions</li>
+                    <li>Bug reports &amp; technical issues</li>
+                    <li>Account &amp; data deletion requests</li>
+                    <li>General feedback &amp; trivia suggestions</li>
                 </ul>
             </div>
 
@@ -1181,7 +1201,7 @@ html, body {
     <div class="cta-section">
         <div class="cta-content">
             <h2 class="section-heading" style="margin-bottom: 0;">Ready to play?</h2>
-            <p class="section-desc">Download Word Scramble Trivia on Google Play and start your puzzle journey today.</p>
+            <p class="section-desc">Download Word Scramble Trivia on Google Play and start your puzzle streak today.</p>
             <a class="btn-purple" href="https://play.google.com/store/apps/details?id=com.linkvibestudios.wordscrambletrivia" target="_blank" rel="noopener noreferrer">
                 <svg viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: #ffffff;"><path d="M3.609 1.814L13.793 12 3.61 22.186c-.36-.36-.61-.88-.61-1.486V3.3c0-.606.25-1.126.61-1.486zM15.207 13.414l2.122 2.121-12.72 7.345 10.598-9.466zm0-2.828L4.609 1.12 17.33 8.465l-2.123 2.121zm1.414 1.414l3.18-1.836c.866-.5 1.414.048 1.414.542v.588c0 .494-.548 1.042-1.414.542l-3.18-1.836z"/></svg>
                 Get it on Google Play
@@ -1193,51 +1213,83 @@ html, body {
     <footer>
         <div class="footer-top">
             <div class="footer-brand">
-                <img src="linkvibe-banner.png" alt="LinkVibe™ Studios" class="footer-brand-img">
+                <img src="linkvibe-banner.png" alt="LinkVibe Studios" class="footer-brand-img">
                 <p>Independent mobile game development studio crafting engaging Android experiences.</p>
                 <p><a href="mailto:support@linkvibestudios.com" style="color: #a78bfa; text-decoration: none; font-size: 0.85rem;">support@linkvibestudios.com</a></p>
             </div>
             <div class="footer-nav">
                 <a href="privacy.html">Privacy Policy</a>
                 <a href="#games">Games</a>
+                <a href="#preview">Gameplay</a>
                 <a href="#studio">Studio</a>
                 <a href="#support">Support</a>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>© 2026 LinkVibe Studios. All rights reserved.</p>
+            <p>&copy; 2026 LinkVibe Studios™. All rights reserved.</p>
             <p>Made for players everywhere</p>
         </div>
     </footer>
 
     <!-- LIGHTBOX FULLSCREEN MODAL -->
     <div id="lightboxModal" class="lightbox-modal" onclick="closeLightbox(event)">
+        <button type="button" class="modal-nav modal-prev" aria-label="Previous screenshot" onclick="stepLightbox(-1, event)">&#8249;</button>
         <div class="lightbox-content-frame">
             <div class="modal-close" onclick="closeLightbox(event)">&times;</div>
             <img id="lightboxImg" class="lightbox-img" src="" alt="Word Scramble Trivia Fullscreen">
+            <div id="lightboxCaption" class="lightbox-caption"></div>
         </div>
+        <button type="button" class="modal-nav modal-next" aria-label="Next screenshot" onclick="stepLightbox(1, event)">&#8250;</button>
     </div>
 
     <!-- LIGHTBOX SCRIPT -->
     <script>
-        function openLightbox(src) {
-            const modal = document.getElementById('lightboxModal');
+        const galleryItems = [
+            { src: 'screen-1.png', caption: 'Flawless Solve Burst — Movies & TV' },
+            { src: 'screen-2.png', caption: 'Sunset Amber Theme — World History' },
+            { src: 'screen-3.png', caption: 'Select Topic — 10+ Trivia Categories' },
+            { src: 'screen-4.png', caption: 'Lucky Spin Wheel — Free Coins & Boosters' },
+            { src: 'screen-5.png', caption: '30-Day Streak Rewards Calendar' },
+            { src: 'screen-6.png', caption: 'Career Stats & 30 Milestones' }
+        ];
+
+        let currentSlide = 0;
+
+        function renderLightbox() {
             const img = document.getElementById('lightboxImg');
-            img.src = src;
-            modal.classList.add('active');
+            const caption = document.getElementById('lightboxCaption');
+            const item = galleryItems[currentSlide];
+            img.src = item.src;
+            img.alt = item.caption;
+            caption.textContent = `${item.caption} (${currentSlide + 1} / ${galleryItems.length})`;
+        }
+
+        function openLightbox(index) {
+            currentSlide = index;
+            renderLightbox();
+            document.getElementById('lightboxModal').classList.add('active');
             document.body.style.overflow = 'hidden';
+        }
+
+        function stepLightbox(delta, e) {
+            if (e) e.stopPropagation();
+            currentSlide = (currentSlide + delta + galleryItems.length) % galleryItems.length;
+            renderLightbox();
         }
 
         function closeLightbox(e) {
             if (!e || e.target.id === 'lightboxModal' || e.target.classList.contains('modal-close')) {
-                const modal = document.getElementById('lightboxModal');
-                modal.classList.remove('active');
+                document.getElementById('lightboxModal').classList.remove('active');
                 document.body.style.overflow = '';
             }
         }
 
         document.addEventListener('keydown', (e) => {
+            const modal = document.getElementById('lightboxModal');
+            if (!modal.classList.contains('active')) return;
             if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') stepLightbox(1);
+            if (e.key === 'ArrowLeft') stepLightbox(-1);
         });
     </script>
 
