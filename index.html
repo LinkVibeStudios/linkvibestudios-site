@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Google tag -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNQBT5WQ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LinkVibe Studios | Mobile Games &amp; Word Scramble Trivia</title>
@@ -486,13 +494,14 @@
             position: fixed !important;
             inset: 0 !important;
             z-index: 1000;
-            width: 100vw !important;
-            height: 100vh !important;
+            width: 100% !important;
+            height: 100vh;
+            height: 100dvh !important;
             background-color: rgba(5, 4, 12, 0.92);
             backdrop-filter: blur(10px);
             align-items: center;
             justify-content: center;
-            padding: 24px;
+            padding: 20px 16px calc(28px + env(safe-area-inset-bottom, 0px)) 16px;
             opacity: 0;
             overflow: hidden !important;
             touch-action: none !important;
@@ -505,14 +514,13 @@
         }
 
         .lightbox-content-frame {
-            position: relative;
-            max-width: 90vw;
-            max-height: 90vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
             gap: 12px;
+            max-width: 92vw;
+            max-height: 100%;
             animation: modalZoom 0.25s ease;
         }
 
@@ -521,9 +529,19 @@
             to { transform: scale(1); opacity: 1; }
         }
 
+        .lightbox-img-wrap {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 0;
+        }
+
         .lightbox-img {
-            max-width: 86vw !important;
-            max-height: 78vh !important;
+            max-width: 82vw !important;
+            max-height: 74dvh !important;
+            width: auto;
+            height: auto;
             border-radius: 18px;
             border: 2px solid var(--cyan-accent);
             box-shadow: 0 0 35px rgba(0, 217, 255, 0.4), 0 0 70px rgba(124, 58, 237, 0.35);
@@ -536,20 +554,24 @@
             font-weight: 600;
             color: #e2e8f0;
             text-align: center;
+            max-width: min(86vw, 420px);
+            line-height: 1.35;
         }
 
         .modal-close {
             position: absolute;
-            top: -16px;
-            right: -16px;
-            background: #181433;
-            border: 1px solid var(--cyan-accent);
+            top: 10px;
+            right: 10px;
+            z-index: 20;
+            background: rgba(9, 8, 18, 0.88);
+            border: 1.5px solid var(--cyan-accent);
             color: #ffffff;
             width: 38px;
             height: 38px;
             border-radius: 50%;
             font-size: 1.4rem;
             font-weight: 700;
+            line-height: 1;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -560,7 +582,7 @@
         }
 
         .modal-close:hover {
-            transform: scale(1.12);
+            transform: scale(1.1);
             background: var(--purple-btn);
         }
 
@@ -899,13 +921,30 @@
                 width: 100%;
                 max-width: 260px;
             }
+            .lightbox-modal {
+                padding: 16px 12px calc(36px + env(safe-area-inset-bottom, 0px)) 12px;
+            }
+            .lightbox-img {
+                max-width: 76vw !important;
+                max-height: 66dvh !important;
+            }
+            .lightbox-caption {
+                font-size: 0.84rem;
+            }
+            .modal-close {
+                width: 34px;
+                height: 34px;
+                font-size: 1.25rem;
+                top: 8px;
+                right: 8px;
+            }
             .modal-nav {
                 width: 38px;
                 height: 38px;
                 font-size: 1.25rem;
             }
-            .modal-prev { left: 10px; }
-            .modal-next { right: 10px; }
+            .modal-prev { left: 8px; }
+            .modal-next { right: 8px; }
         }
     </style>
 </head>
@@ -1235,8 +1274,10 @@
     <div id="lightboxModal" class="lightbox-modal" onclick="closeLightbox(event)">
         <button type="button" class="modal-nav modal-prev" aria-label="Previous screenshot" onclick="stepLightbox(-1, event)">&#8249;</button>
         <div class="lightbox-content-frame">
-            <div class="modal-close" onclick="closeLightbox(event)">&times;</div>
-            <img id="lightboxImg" class="lightbox-img" src="" alt="Word Scramble Trivia Fullscreen">
+            <div class="lightbox-img-wrap">
+                <button type="button" class="modal-close" aria-label="Close screenshot" onclick="closeLightbox(event)">&times;</button>
+                <img id="lightboxImg" class="lightbox-img" src="" alt="Word Scramble Trivia Fullscreen">
+            </div>
             <div id="lightboxCaption" class="lightbox-caption"></div>
         </div>
         <button type="button" class="modal-nav modal-next" aria-label="Next screenshot" onclick="stepLightbox(1, event)">&#8250;</button>
@@ -1278,7 +1319,7 @@
         }
 
         function closeLightbox(e) {
-            if (!e || e.target.id === 'lightboxModal' || e.target.classList.contains('modal-close')) {
+            if (!e || e.target.id === 'lightboxModal' || e.target.closest('.modal-close')) {
                 document.getElementById('lightboxModal').classList.remove('active');
                 document.body.style.overflow = '';
             }
